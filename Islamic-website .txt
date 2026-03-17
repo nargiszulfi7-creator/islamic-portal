@@ -1,0 +1,260 @@
+
+
+Islamic-website
+├── index.html (Home)
+├── prayer.html (Prayer Times)
+├── duas.html (Duas)
+├── books.html (Islamic Books)
+├── surahs.html (Popular Surahs)
+└── style.css (Common CSS for all pages)
+style.css (common styles for all pages)
+Save this file as style.css.
+CSS
+Copy code
+body{
+font-family: Arial, sans-serif;
+margin:0;
+line-height:1.4;
+background:#f4f6f4;
+}
+header{
+background:#0b6623;
+color:white;
+padding:12px;
+text-align:center;
+}
+nav{
+background:#064d1a;
+text-align:center;
+padding:6px;
+}
+nav a{
+color:white;
+margin:6px;
+text-decoration:none;
+font-size:14px;
+}
+nav a:hover{
+text-decoration:underline;
+}
+section{
+padding:15px;
+text-align:center;
+}
+.container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:8px;
+}
+.card{
+background:white;
+padding:10px;
+width:240px;
+border-radius:6px;
+box-shadow:0 0 5px rgba(0,0,0,0.1);
+font-size:14px;
+}
+button{
+background:#0b6623;
+color:white;
+border:none;
+padding:6px 12px;
+cursor:pointer;
+margin-top:5px;
+}
+input, select{
+padding:6px;
+margin:4px;
+}
+footer{
+background:#0b6623;
+color:white;
+text-align:center;
+padding:8px;
+font-size:13px;
+}
+index.html (Home Page)
+HTML
+Copy code
+<!DOCTYPE html>
+<html>
+<head>
+<title>Islamic Website - Home</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h2>🌙 Islamic Portal</h2>
+<p>Quran • Hadith • Duas • Prayer Times • Islamic Books</p>
+</header>
+<nav>
+<a href="index.html">Home</a>
+<a href="prayer.html">Prayer Times</a>
+<a href="duas.html">Duas</a>
+<a href="books.html">Books</a>
+<a href="surahs.html">Popular Surahs</a>
+</nav>
+<section>
+<h3>Welcome to Islamic Portal</h3>
+<p>Learn Islam, read Quran, explore Duas, check prayer times, and download Islamic books.</p>
+</section>
+<footer>
+© 2026 Islamic Portal
+</footer>
+</body>
+</html>
+prayer.html (Prayer Times Page)
+HTML
+Copy code
+<!DOCTYPE html>
+<html>
+<head>
+<title>Prayer Times</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h2>🕋 Prayer Times</h2>
+</header>
+<nav>
+<a href="index.html">Home</a>
+<a href="prayer.html">Prayer Times</a>
+<a href="duas.html">Duas</a>
+<a href="books.html">Books</a>
+<a href="surahs.html">Popular Surahs</a>
+</nav>
+<section>
+<h3>Check Prayer Time in Your City</h3>
+<select id="citySelect">
+<option value="Islamabad">Islamabad</option>
+<option value="Karachi">Karachi</option>
+<option value="Lahore">Lahore</option>
+<option value="Rawalpindi">Rawalpindi</option>
+</select>
+<button onclick="showPrayer()">Show Prayer Times</button>
+<div class="card" id="prayerTimes">
+Select your city and click the button
+</div>
+</section>
+<footer>
+© 2026 Islamic Portal
+</footer>
+<script>
+const prayerData = {
+"Islamabad": "Fajr 5:10 AM | Dhuhr 12:30 PM | Asr 4:15 PM | Maghrib 6:20 PM | Isha 7:45 PM",
+"Karachi": "Fajr 4:50 AM | Dhuhr 12:15 PM | Asr 3:50 PM | Maghrib 6:00 PM | Isha 7:20 PM",
+"Lahore": "Fajr 5:05 AM | Dhuhr 12:25 PM | Asr 4:10 PM | Maghrib 6:15 PM | Isha 7:35 PM",
+"Rawalpindi": "Fajr 5:08 AM | Dhuhr 12:28 PM | Asr 4:12 PM | Maghrib 6:18 PM | Isha 7:38 PM"
+};
+function showPrayer(){
+let city = document.getElementById("citySelect").value;
+document.getElementById("prayerTimes").innerText = prayerData[city];
+}
+</script>
+</body>
+</html>
+duas.html (Duas Page)
+HTML
+Copy code
+<!DOCTYPE html>
+<html>
+<head>
+<title>Duas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h2>🤲 Duas</h2>
+</header>
+<nav>
+<a href="index.html">Home</a>
+<a href="prayer.html">Prayer Times</a>
+<a href="duas.html">Duas</a>
+<a href="books.html">Books</a>
+<a href="surahs.html">Popular Surahs</a>
+</nav>
+<section>
+<h3>Important Duas</h3>
+<div class="container">
+<div class="card">رَبِّ زِدْنِي عِلْمًا<br>My Lord increase me in knowledge</div>
+<div class="card">اللَّهُمَّ اغْفِرْ لِي وَلِوَالِدَيَّ<br>O Allah forgive me and my parents</div>
+<div class="card">سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ<br>Glory be to Allah and all praise to Him</div>
+<div class="card">رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً<br>Our Lord give us good in this world</div>
+</div>
+</section>
+<footer>
+© 2026 Islamic Portal
+</footer>
+</body>
+</html>
+books.html (Islamic Books Page)
+HTML
+Copy code
+<!DOCTYPE html>
+<html>
+<head>
+<title>Islamic Books</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h2>📚 Islamic Books</h2>
+</header>
+<nav>
+<a href="index.html">Home</a>
+<a href="prayer.html">Prayer Times</a>
+<a href="duas.html">Duas</a>
+<a href="books.html">Books</a>
+<a href="surahs.html">Popular Surahs</a>
+</nav>
+<section>
+<h3>Download Islamic Books</h3>
+<div class="container">
+<div class="card"><a href="#">Tafsir Ibn Kathir (PDF)</a></div>
+<div class="card"><a href="#">Riyad-us-Saliheen (PDF)</a></div>
+<div class="card"><a href="#">Fortress of the Muslim (PDF)</a></div>
+<div class="card"><a href="#">Seerat-un-Nabi (PDF)</a></div>
+</div>
+</section>
+<footer>
+© 2026 Islamic Portal
+</footer>
+</body>
+</html>
+surahs.html (Popular Surahs Page)
+HTML
+Copy code
+<!DOCTYPE html>
+<html>
+<head>
+<title>Popular Surahs</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h2>📖 Popular Surahs of Quran</h2>
+</header>
+<nav>
+<a href="index.html">Home</a>
+<a href="prayer.html">Prayer Times</a>
+<a href="duas.html">Duas</a>
+<a href="books.html">Books</a>
+<a href="surahs.html">Popular Surahs</a>
+</nav>
+<section>
+<h3>Surahs</h3>
+<div class="container">
+<div class="card">Surah Al-Fatiha</div>
+<div class="card">Surah Al-Baqarah</div>
+<div class="card">Surah Yaseen</div>
+<div class="card">Surah Ar-Rahman</div>
+<div class="card">Surah Al-Mulk</div>
+</div>
+</section>
+<footer>
+© 2026 Islamic Portal
+</footer>
+</body>
+</html>
